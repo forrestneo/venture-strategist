@@ -1,0 +1,4 @@
+interface:
+  display_name: "合伙人机制设计方案"
+  short_description: "用自然语言或上传文件完成合伙人机制设计方案，输出可复核结果和行动清单"
+  default_prompt: "使用 $mayihr-hr-plus-0842 请帮我完成合伙人机制设计方案：内部合伙人选拔/出资/分红/退出/继承的完整机制。"

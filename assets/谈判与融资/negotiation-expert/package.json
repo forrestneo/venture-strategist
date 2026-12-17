@@ -1,0 +1,9 @@
+{
+  "name": "negotiation-expert",
+  "version": "1.2.0",
+  "description": "可审计的谈判专家 Skill：整合六包参考技能厚资产（话术/理论/成交协议/三层框架/策略版式）",
+  "displayName": "谈判专家",
+  "author": "SenseTime Office Raccoon",
+  "license": "MIT",
+  "keywords": ["negotiation", "BATNA", "deal-audit", "技能市场", "listing-ready"]
+}

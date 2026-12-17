@@ -1,0 +1,548 @@
+[
+  {
+    "name": "pest-analysis",
+    "cluster": "战略外部环境分析",
+    "desc": "",
+    "trigger_words_en": [
+      "pest",
+      "pestel"
+    ],
+    "related": {
+      "depends-on": [],
+      "contrasts-with": [
+        "porter-five-forces"
+      ],
+      "composes-with": [
+        "swot-analysis"
+      ]
+    }
+  },
+  {
+    "name": "porter-five-forces",
+    "cluster": "战略外部环境分析",
+    "desc": "",
+    "trigger_words_en": [
+      "porter"
+    ],
+    "related": {
+      "depends-on": [
+        "pest-analysis"
+      ],
+      "contrasts-with": [
+        "industry-competition-structure"
+      ],
+      "composes-with": [
+        "swot-analysis"
+      ]
+    }
+  },
+  {
+    "name": "industry-competition-structure",
+    "cluster": "战略外部环境分析",
+    "desc": "",
+    "trigger_words_en": [
+      "cr4",
+      "cr8"
+    ],
+    "related": {
+      "depends-on": [
+        "porter-five-forces"
+      ],
+      "contrasts-with": [],
+      "composes-with": []
+    }
+  },
+  {
+    "name": "stakeholder-analysis",
+    "cluster": "战略外部环境分析",
+    "desc": "",
+    "trigger_words_en": [],
+    "related": {
+      "depends-on": [],
+      "contrasts-with": [],
+      "composes-with": [
+        "swot-analysis"
+      ]
+    }
+  },
+  {
+    "name": "life-cycle-theory",
+    "cluster": "战略外部环境分析",
+    "desc": "",
+    "trigger_words_en": [
+      "plc"
+    ],
+    "related": {
+      "depends-on": [],
+      "contrasts-with": [],
+      "composes-with": [
+        "bcg-matrix"
+      ]
+    }
+  },
+  {
+    "name": "swot-analysis",
+    "cluster": "战略内部环境与定位",
+    "desc": "",
+    "trigger_words_en": [
+      "swot"
+    ],
+    "related": {
+      "depends-on": [
+        "pest-analysis",
+        "porter-five-forces"
+      ],
+      "contrasts-with": [
+        "space-matrix"
+      ],
+      "composes-with": [
+        "value-chain-analysis",
+        "stakeholder-analysis"
+      ]
+    }
+  },
+  {
+    "name": "value-chain-analysis",
+    "cluster": "战略内部环境与定位",
+    "desc": "",
+    "trigger_words_en": [],
+    "related": {
+      "depends-on": [],
+      "contrasts-with": [],
+      "composes-with": [
+        "swot-analysis"
+      ]
+    }
+  },
+  {
+    "name": "space-matrix",
+    "cluster": "战略内部环境与定位",
+    "desc": "",
+    "trigger_words_en": [
+      "space"
+    ],
+    "related": {
+      "depends-on": [
+        "swot-analysis"
+      ],
+      "contrasts-with": [
+        "swot-analysis"
+      ],
+      "composes-with": []
+    }
+  },
+  {
+    "name": "radar-chart",
+    "cluster": "战略内部环境与定位",
+    "desc": "",
+    "trigger_words_en": [],
+    "related": {
+      "depends-on": [],
+      "contrasts-with": [
+        "balanced-scorecard"
+      ],
+      "composes-with": []
+    }
+  },
+  {
+    "name": "bcg-matrix",
+    "cluster": "业务组合与战略选择",
+    "desc": "",
+    "trigger_words_en": [
+      "bcg"
+    ],
+    "related": {
+      "depends-on": [],
+      "contrasts-with": [
+        "ge-matrix",
+        "directional-policy-matrix"
+      ],
+      "composes-with": [
+        "ansoff-matrix",
+        "life-cycle-theory"
+      ]
+    }
+  },
+  {
+    "name": "ge-matrix",
+    "cluster": "业务组合与战略选择",
+    "desc": "",
+    "trigger_words_en": [],
+    "related": {
+      "depends-on": [],
+      "contrasts-with": [
+        "bcg-matrix"
+      ],
+      "composes-with": []
+    }
+  },
+  {
+    "name": "directional-policy-matrix",
+    "cluster": "业务组合与战略选择",
+    "desc": "",
+    "trigger_words_en": [
+      "dpm"
+    ],
+    "related": {
+      "depends-on": [],
+      "contrasts-with": [
+        "bcg-matrix",
+        "ge-matrix"
+      ],
+      "composes-with": []
+    }
+  },
+  {
+    "name": "ansoff-matrix",
+    "cluster": "业务组合与战略选择",
+    "desc": "",
+    "trigger_words_en": [],
+    "related": {
+      "depends-on": [],
+      "contrasts-with": [],
+      "composes-with": [
+        "bcg-matrix"
+      ]
+    }
+  },
+  {
+    "name": "product-market-evolution-matrix",
+    "cluster": "业务组合与战略选择",
+    "desc": "",
+    "trigger_words_en": [],
+    "related": {
+      "depends-on": [
+        "bcg-matrix",
+        "ge-matrix"
+      ],
+      "contrasts-with": [
+        "bcg-matrix"
+      ],
+      "composes-with": []
+    }
+  },
+  {
+    "name": "internal-factor-evaluation-matrix",
+    "cluster": "业务组合与战略选择",
+    "desc": "",
+    "trigger_words_en": [
+      "ife"
+    ],
+    "related": {
+      "depends-on": [],
+      "contrasts-with": [],
+      "composes-with": [
+        "swot-analysis"
+      ]
+    }
+  },
+  {
+    "name": "strategic-group-analysis-matrix",
+    "cluster": "业务组合与战略选择",
+    "desc": "",
+    "trigger_words_en": [],
+    "related": {
+      "depends-on": [
+        "porter-five-forces"
+      ],
+      "contrasts-with": [],
+      "composes-with": []
+    }
+  },
+  {
+    "name": "kpi",
+    "cluster": "人力资源与绩效",
+    "desc": "",
+    "trigger_words_en": [
+      "kpi",
+      "okr"
+    ],
+    "related": {
+      "depends-on": [
+        "balanced-scorecard"
+      ],
+      "contrasts-with": [],
+      "composes-with": [
+        "fishbone-diagram",
+        "eva"
+      ]
+    }
+  },
+  {
+    "name": "balanced-scorecard",
+    "cluster": "人力资源与绩效",
+    "desc": "",
+    "trigger_words_en": [
+      "bsc"
+    ],
+    "related": {
+      "depends-on": [],
+      "contrasts-with": [],
+      "composes-with": [
+        "kpi",
+        "7s-model",
+        "eva"
+      ]
+    }
+  },
+  {
+    "name": "360-degree-feedback",
+    "cluster": "人力资源与绩效",
+    "desc": "",
+    "trigger_words_en": [],
+    "related": {
+      "depends-on": [],
+      "contrasts-with": [
+        "behavioral-event-interview"
+      ],
+      "composes-with": [
+        "kpi",
+        "job-value-evaluation"
+      ]
+    }
+  },
+  {
+    "name": "behavioral-event-interview",
+    "cluster": "人力资源与绩效",
+    "desc": "",
+    "trigger_words_en": [
+      "bei",
+      "star"
+    ],
+    "related": {
+      "depends-on": [],
+      "contrasts-with": [],
+      "composes-with": [
+        "360-degree-feedback",
+        "job-value-evaluation"
+      ]
+    }
+  },
+  {
+    "name": "eva",
+    "cluster": "人力资源与绩效",
+    "desc": "",
+    "trigger_words_en": [
+      "eva",
+      "wacc"
+    ],
+    "related": {
+      "depends-on": [],
+      "contrasts-with": [
+        "kpi"
+      ],
+      "composes-with": [
+        "balanced-scorecard"
+      ]
+    }
+  },
+  {
+    "name": "fishbone-diagram",
+    "cluster": "人力资源与绩效",
+    "desc": "",
+    "trigger_words_en": [],
+    "related": {
+      "depends-on": [],
+      "contrasts-with": [],
+      "composes-with": [
+        "kpi",
+        "5w2h"
+      ]
+    }
+  },
+  {
+    "name": "job-value-evaluation",
+    "cluster": "人力资源与绩效",
+    "desc": "",
+    "trigger_words_en": [
+      "ipe"
+    ],
+    "related": {
+      "depends-on": [],
+      "contrasts-with": [],
+      "composes-with": [
+        "360-degree-feedback",
+        "work-measurement"
+      ]
+    }
+  },
+  {
+    "name": "work-measurement",
+    "cluster": "人力资源与绩效",
+    "desc": "",
+    "trigger_words_en": [
+      "pts"
+    ],
+    "related": {
+      "depends-on": [],
+      "contrasts-with": [],
+      "composes-with": [
+        "kpi",
+        "job-value-evaluation"
+      ]
+    }
+  },
+  {
+    "name": "decision-tree",
+    "cluster": "决策与计划",
+    "desc": "",
+    "trigger_words_en": [
+      "emv"
+    ],
+    "related": {
+      "depends-on": [],
+      "contrasts-with": [],
+      "composes-with": [
+        "critical-path-method"
+      ]
+    }
+  },
+  {
+    "name": "strategy-clock",
+    "cluster": "决策与计划",
+    "desc": "",
+    "trigger_words_en": [],
+    "related": {
+      "depends-on": [],
+      "contrasts-with": [
+        "porter-five-forces"
+      ],
+      "composes-with": [
+        "swot-analysis"
+      ]
+    }
+  },
+  {
+    "name": "critical-path-method",
+    "cluster": "决策与计划",
+    "desc": "",
+    "trigger_words_en": [
+      "cpm"
+    ],
+    "related": {
+      "depends-on": [],
+      "contrasts-with": [],
+      "composes-with": [
+        "decision-tree"
+      ]
+    }
+  },
+  {
+    "name": "brainstorming",
+    "cluster": "创新与变革",
+    "desc": "",
+    "trigger_words_en": [
+      "brainstorm"
+    ],
+    "related": {
+      "depends-on": [],
+      "contrasts-with": [
+        "six-thinking-hats"
+      ],
+      "composes-with": [
+        "5w2h"
+      ]
+    }
+  },
+  {
+    "name": "six-thinking-hats",
+    "cluster": "创新与变革",
+    "desc": "",
+    "trigger_words_en": [],
+    "related": {
+      "depends-on": [],
+      "contrasts-with": [
+        "brainstorming"
+      ],
+      "composes-with": [
+        "5w2h"
+      ]
+    }
+  },
+  {
+    "name": "5w2h",
+    "cluster": "创新与变革",
+    "desc": "",
+    "trigger_words_en": [],
+    "related": {
+      "depends-on": [],
+      "contrasts-with": [],
+      "composes-with": [
+        "fishbone-diagram",
+        "brainstorming"
+      ]
+    }
+  },
+  {
+    "name": "business-reengineering",
+    "cluster": "创新与变革",
+    "desc": "",
+    "trigger_words_en": [
+      "bpr"
+    ],
+    "related": {
+      "depends-on": [],
+      "contrasts-with": [],
+      "composes-with": [
+        "7s-model",
+        "critical-path-method"
+      ]
+    }
+  },
+  {
+    "name": "7s-model",
+    "cluster": "组织与领导力",
+    "desc": "",
+    "trigger_words_en": [],
+    "related": {
+      "depends-on": [],
+      "contrasts-with": [],
+      "composes-with": [
+        "managerial-grid",
+        "balanced-scorecard",
+        "schein-organizational-culture"
+      ]
+    }
+  },
+  {
+    "name": "schein-organizational-culture",
+    "cluster": "组织与领导力",
+    "desc": "",
+    "trigger_words_en": [],
+    "related": {
+      "depends-on": [],
+      "contrasts-with": [],
+      "composes-with": [
+        "7s-model"
+      ]
+    }
+  },
+  {
+    "name": "situational-leadership",
+    "cluster": "组织与领导力",
+    "desc": "",
+    "trigger_words_en": [],
+    "related": {
+      "depends-on": [],
+      "contrasts-with": [
+        "managerial-grid"
+      ],
+      "composes-with": []
+    }
+  },
+  {
+    "name": "managerial-grid",
+    "cluster": "组织与领导力",
+    "desc": "",
+    "trigger_words_en": [],
+    "related": {
+      "depends-on": [],
+      "contrasts-with": [
+        "situational-leadership"
+      ],
+      "composes-with": [
+        "7s-model"
+      ]
+    }
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "name": "bm-blue-ocean",
+  "version": "1.0.0",
+  "description": "蓝海战略四步动作（Blue Ocean Strategy，BOS）。用剔除、减少、增加、创造四步动作重构价值曲线，跳出同质竞争，做价值创新。 Use when the user mentions: 蓝海战略、四步动作框架、价值曲线、价值创新、战略布局图、红海、差异化、重建市场边界、非顾客。基于公开著述与通用商业框架整理，覆盖介绍、模型、分析、案例、实践与落地建议，供商业模式学习与内部研讨参考；不构成商业决策依据，不产出结论性判断，案例仅用于方法迁移，不宣称代表任何框架权利人官方口径。",
+  "displayName": "蓝海战略四步动作",
+  "author": "ChengGe",
+  "tags": [
+    "business-model",
+    "blue-ocean",
+    "value-innovation",
+    "strategy",
+    "framework",
+    "技能市场",
+    "bm-series"
+  ],
+  "minOpenclawVersion": "0.20.0",
+  "entry": "SKILL.md",
+  "created": "2026-11-16",
+  "license": "MIT",
+  "repository": "",
+  "homepage": ""
+}

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>战略诊断报告（模板骨架）</title>
+<!--
+  战略管理大师 · 报告静态骨架
+  用途：手动起草战略诊断报告时的可视化模板（含证据等级着色样式）。
+  自动化生成请用 scripts/gen_report.py（读取 JSON 自动产出同结构 HTML）。
+  证据等级配色约定：
+    强证 #0d9488(青绿) | 中 #1f6feb(蓝) | 弱 #f59e0b(琥珀) | 推断 #94a3b8(灰)
+-->
+<style>
+  body{font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;max-width:900px;margin:0 auto;padding:28px 22px;color:#1f2a37;line-height:1.6}
+  h1{font-size:24px;border-bottom:3px solid #1f6feb;padding-bottom:10px}
+  h2{font-size:19px;margin-top:30px;border-left:4px solid #0d9488;padding-left:10px}
+  .meta{color:#5b6b7e;font-size:13px}
+  .gate{background:#fffaf0;border:1px solid #f59e0b;border-radius:8px;padding:10px 14px;margin:12px 0;font-size:14px}
+  .grade{display:inline-block;color:#fff;padding:1px 7px;border-radius:6px;font-size:12px;font-weight:600}
+  .g-strong{background:#0d9488} .g-mid{background:#1f6feb} .g-weak{background:#f59e0b} .g-infer{background:#94a3b8}
+  table{width:100%;border-collapse:collapse;font-size:14px}
+  th,td{border:1px solid #e3e9f2;padding:8px 10px;text-align:left}
+  th{background:#eef3fb}
+  .path{border:1px solid #e3e9f2;border-radius:10px;padding:12px 16px;margin:10px 0}
+</style>
+</head>
+<body>
+  <h1>【对象】战略诊断报告</h1>
+  <div class="meta">时间：YYYY-MM-DD ｜ 方法论：strategy-master 四维框架 + 证据分级</div>
+
+  <!-- 阶段门声明：有数据缺口时必填 -->
+  <div class="gate">⚠️ 阶段门声明（数据缺口 / 假设）：【在此写明缺失数据与假设】</div>
+
+  <h2>一、战略诊断</h2>
+  <!-- 每条结论后加证据等级：<span class="grade g-strong">强证</span> 等 -->
+  <ul>
+    <li>结论陈述 <span class="grade g-strong">强证</span></li>
+    <li>方向性判断 <span class="grade g-infer">推断</span></li>
+  </ul>
+
+  <h2>二、战略定位</h2>
+  <p><b>一句话战略：</b>【动词 + 目标用户 + 核心价值 + 差异化】</p>
+
+  <h2>三、短中长期战略</h2>
+  <div class="path"><b>短期（0-6月）</b> — 【目标】<br>关键行动 / KPI / 检查点</div>
+
+  <h2>四、核心风险与应对</h2>
+  <table>
+    <tr><th>风险</th><th>概率</th><th>影响</th><th>应对</th></tr>
+    <tr><td>【风险】</td><td>高/中/低</td><td>高/中/低</td><td>【Plan B】</td></tr>
+  </table>
+
+  <h2>五、治理视角诊断</h2>
+  <p><b>阶段：</b>【初创/成熟/转型】 ｜ <b>最该补的一块：</b>【能力群】</p>
+
+  <footer style="margin-top:36px;border-top:1px solid #e3e9f2;padding-top:12px;color:#94a3b8;font-size:12px">
+    战略不是想出来的，是打出来的。先开枪，再瞄准。
+  </footer>
+</body>
+</html>

@@ -1,0 +1,4 @@
+interface:
+  display_name: "初创团队架构与股权设计｜简诗 AI"
+  short_description: "为种子轮到A轮阶段的创业公司设计团队结构、招聘计划、薪酬策略和股权分配方案，按收入里程碑对齐各角色入职时间。"
+  default_prompt: "使用 $team-composition-analysis 完成“初创团队架构与股权设计”任务，并给出可执行结果。"

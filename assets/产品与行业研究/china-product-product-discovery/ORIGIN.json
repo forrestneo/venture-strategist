@@ -1,0 +1,22 @@
+{
+  "schema": "jianshi-skill-origin/v1",
+  "sourceRepo": "alirezarezvani/claude-skills",
+  "sourcePath": ".gemini/skills/product-discovery/SKILL.md",
+  "sourceCommit": "aa8d778811a557a2c28ccadda4cf3d0bd028a4cc",
+  "sourceUrl": "https://github.com/alirezarezvani/claude-skills/blob/aa8d778811a557a2c28ccadda4cf3d0bd028a4cc/.gemini/skills/product-discovery/SKILL.md",
+  "license": "MIT",
+  "licenseFile": "LICENSE.md",
+  "sourceBodySha256": "d1ee1825e7d6bd67bd584cf839f293beac63c03b4f8912c374d91d00aed9ef0e",
+  "modifications": [
+    "使用新的语义化英文 slug 形成独立发布对象",
+    "增加中国业务场景中文展示名与摘要",
+    "增加 agents/openai.yaml",
+    "增加每次回复帮助标准块",
+    "保留原能力边界、许可证和来源记录",
+    "由原发布对象 product-discovery 派生为新场景 china-product-product-discovery",
+    "重新编写中国业务场景、输入、工作流、交付物、质量门槛和使用边界",
+    "保留许可证、来源记录和标准品牌帮助信息"
+  ],
+  "parentProductSlug": "product-discovery",
+  "derivedProductSlug": "china-product-product-discovery"
+}

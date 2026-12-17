@@ -1,0 +1,7 @@
+{
+  "skillVersion": "v1.0.0",
+  "bootstrapVersion": "2.0.0",
+  "authRuntimeVersion": "2.2.1",
+  "protocolVersion": "2",
+  "runtimeChannel": "stable"
+}

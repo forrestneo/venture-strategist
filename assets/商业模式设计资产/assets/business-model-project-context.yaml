@@ -1,0 +1,19 @@
+schema_version: "1.0"
+skill: "biz-model-design"
+mode: "quick"
+project:
+  decision_question: ""
+  scope: ""
+  time_horizon: ""
+  decision_owner: ""
+  decision_deadline: ""
+input_governance:
+  requested_depth: "D2_directional"
+  allowed_depth: "D0_insufficient"
+  known_facts: []
+  assumptions: []
+  critical_missing: []
+  version_conflicts: []
+conclusions: []
+next_evidence: []
+next_decision: ""

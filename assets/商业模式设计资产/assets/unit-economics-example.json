@@ -1,0 +1,20 @@
+{
+  "currency": "CNY",
+  "period": "month",
+  "unit": "customer",
+  "model_type": "subscription",
+  "price_per_unit": 1200,
+  "variable_cost_per_unit": 420,
+  "fixed_costs": 120000,
+  "expected_volume": 220,
+  "cac": 1800,
+  "gross_profit_per_customer_per_period": 780,
+  "retention_periods": 18,
+  "cash_collection_days": 30,
+  "inventory_days": 0,
+  "payable_days": 15,
+  "source_notes": {
+    "price_per_unit": "示例输入，不代表任何客户事实",
+    "variable_cost_per_unit": "示例输入，不代表任何客户事实"
+  }
+}

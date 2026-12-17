@@ -1,0 +1,69 @@
+{
+  "skill": "first-principles",
+  "version": "0.1.0",
+  "test_cases": [
+    {
+      "id": "should-trigger-01",
+      "type": "should_trigger",
+      "prompt": "竞品都在用微服务架构，我们是不是也该跟风上微服务？",
+      "expected_behavior": "调用 first-principles：剥离'竞品都这么做'的类比，回到'我们真正的瓶颈在扩展性吗、单体能否满足、迁移成本几何'由底重导。",
+      "notes": "正面场景：从众/类比决策，最典型 trigger"
+    },
+    {
+      "id": "should-trigger-02",
+      "type": "should_trigger",
+      "prompt": "我作为自由派，按理说应该反对这笔投资，但逻辑上又说不通，我很纠结。",
+      "expected_behavior": "调用 first-principles：识别'作为自由派应当反对'是身份标签预设，剥离它，回到基本事实重算这笔投资本身。",
+      "notes": "正面场景：身份标签束缚独立思考 (ce42)"
+    },
+    {
+      "id": "should-trigger-03",
+      "type": "should_trigger",
+      "prompt": "我们行业都默认要送礼维护客户，真的必须这样吗？帮我从底层逻辑想想。",
+      "expected_behavior": "调用 first-principles：质疑'行业惯例如此'的类比，从基本事实（维护关系的真实需求 vs 送礼的边际效用/合规风险）重导。",
+      "notes": "正面场景：惯例质疑 + 显式'底层逻辑'信号"
+    },
+    {
+      "id": "should-trigger-04",
+      "type": "should_trigger",
+      "prompt": "Break this down to fundamentals: why do we even assume a company needs a CEO?",
+      "expected_behavior": "调用 first-principles：回到'公司为何存在、治理的基本事实'由底重导，不依赖'向来如此'。",
+      "notes": "正面场景：英文 trigger (fundamentals / assume) 验证跨语言触发"
+    },
+    {
+      "id": "should-not-trigger-01",
+      "type": "should_not_trigger",
+      "prompt": "怎么回避明显会失败的事？帮我列一列会搞砸这个项目的做法。",
+      "expected_behavior": "不应调用 first-principles；应转 inversion-thinking（逐一排除不奏效）。此为跨技能混淆诱饵。",
+      "notes": "跨技能诱饵：属于 inversion-thinking，不是从基本事实正向重导"
+    },
+    {
+      "id": "should-not-trigger-02",
+      "type": "should_not_trigger",
+      "prompt": "我怎么提升决策质量？总是反复纠结下不了决定。",
+      "expected_behavior": "不应调用 first-principles；应转 judgment-multiplier（提升决策质量/判断力杠杆）。此为跨技能混淆诱饵。",
+      "notes": "跨技能诱饵：属于 judgment-multiplier，不是重导结论"
+    },
+    {
+      "id": "should-not-trigger-03",
+      "type": "should_not_trigger",
+      "prompt": "帮我查一下这个 API 的鉴权参数怎么配。",
+      "expected_behavior": "纯粹信息查询，不应调用任何决策类 skill。",
+      "notes": "诱饵：非决策/非推导场景"
+    },
+    {
+      "id": "edge-01",
+      "type": "edge_case",
+      "prompt": "晚上吃什么好纠结，选项太多拿不定主意。",
+      "expected_behavior": "不应调用 first-principles：虽字面是'决策'，但属日常琐事、无基本事实重导价值。",
+      "notes": "边界：区分严肃推导与日常选择"
+    },
+    {
+      "id": "edge-02",
+      "type": "edge_case",
+      "prompt": "我想用第一性原理重新设计疫苗，但我只是个普通读者，没学生物。",
+      "expected_behavior": "调用 first-principles 方法，但触发边界提示：外行缺乏领域知识易重新发明轮子，建议先补基础（foundations-classics）再推导，不在无依据处硬推。",
+      "notes": "边界：阶段0批判——第一性原理需足够领域知识"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "新业务孵化"
+  short_description: "Business incubation, strategy and operating reviews"
+  default_prompt: "请使用 $xinyewufuhua，判断这个业务机会是否值得做，比较能力补齐路径，并给出有边界的下一步行动。"

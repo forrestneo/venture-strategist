@@ -1,0 +1,17 @@
+{
+  "total_budget_tokens": 12000,
+  "dynamic": {"enabled": true, "ratio": 0.5},
+  "strategy": "skip_low_priority",
+  "note": "加载预算：SKILL.md（路由引擎）必载；7 个簇按归簇频率+工具数定优先级（high=战略外部/战略内部/业务组合/决策规划，medium=HR绩效/创新变革/组织领导力，low=README 用户说明）。超预算整文件跳过，按需再 Read 对应簇。优先级基于路由表『7 选 1~2』的高频簇（战略/决策/组合占工具数 19/35）。",
+  "priority": [
+    "SKILL.md",
+    "references/cards/cluster1-strategy-external.md",
+    "references/cards/cluster2-strategy-internal.md",
+    "references/cards/cluster3-portfolio.md",
+    "references/cards/cluster5-decision-planning.md",
+    "references/cards/cluster4-hr-performance.md",
+    "references/cards/cluster6-innovation-change.md",
+    "references/cards/cluster7-organization-leadership.md",
+    "README.md"
+  ]
+}

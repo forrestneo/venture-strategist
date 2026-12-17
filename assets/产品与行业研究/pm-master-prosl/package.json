@@ -1,0 +1,19 @@
+{
+  "name": "pm-master",
+  "displayName": "PM Master 产品经理综合工作流技能",
+  "version": "2.0.0",
+  "description": "面向产品经理和产品负责人的综合工作流技能，覆盖 PRD、需求判断、指标、路线图、用户研究、产品策略、机会探索、增长定价和干系人沟通。",
+  "keywords": [
+    "product-management",
+    "prd",
+    "product-strategy",
+    "user-research",
+    "roadmap",
+    "metrics",
+    "growth",
+    "pricing",
+    "stakeholder"
+  ],
+  "license": "Proprietary - internal 技能市场 package metadata only",
+  "main": "SKILL.md"
+}

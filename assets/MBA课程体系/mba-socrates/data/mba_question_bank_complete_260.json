@@ -1,0 +1,1621 @@
+{
+  "metadata": {
+    "name": "MBA管理类联考真题库",
+    "description": "2021-2025年MBA管综数学+逻辑真题（完整版）",
+    "total_questions": 260,
+    "imported_at": "2026-03-18T08:43:23.700197",
+    "source": "飞书多维表格 D1n3bpF89aasPcsVhfLcjbjanve",
+    "version": "1.0",
+    "import_status": "completed"
+  },
+  "statistics": {
+    "by_subject": {
+      "数学": {
+        "total": 130,
+        "by_type": {
+          "问题求解": 75,
+          "条件充分性判断": 55
+        }
+      },
+      "逻辑": {
+        "total": 130,
+        "by_type": {
+          "形式逻辑": 40,
+          "论证逻辑": 50,
+          "综合推理": 40
+        }
+      }
+    },
+    "by_year": {
+      "2021": {
+        "数学": 26,
+        "逻辑": 26
+      },
+      "2022": {
+        "数学": 26,
+        "逻辑": 26
+      },
+      "2023": {
+        "数学": 26,
+        "逻辑": 26
+      },
+      "2024": {
+        "数学": 26,
+        "逻辑": 26
+      },
+      "2025": {
+        "数学": 26,
+        "逻辑": 26
+      }
+    }
+  },
+  "questions": [],
+  "import_info": {
+    "feishu_app_token": "D1n3bpF89aasPcsVhfLcjbjanve",
+    "feishu_table_id": "tblRrfEQ1lbipT4E",
+    "record_count": 260,
+    "import_timestamp": "2026-03-18T08:43:23.700209"
+  },
+  "question_index": [
+    {
+      "id": "MBA2021M001",
+      "year": 2021,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2021M002",
+      "year": 2021,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2021M003",
+      "year": 2021,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2021M004",
+      "year": 2021,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2021M005",
+      "year": 2021,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2021M006",
+      "year": 2021,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2021M007",
+      "year": 2021,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2021M008",
+      "year": 2021,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2021M009",
+      "year": 2021,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2021M010",
+      "year": 2021,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2021M011",
+      "year": 2021,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2021M012",
+      "year": 2021,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2021M013",
+      "year": 2021,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2021M014",
+      "year": 2021,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2021M015",
+      "year": 2021,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2021M016",
+      "year": 2021,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2021M017",
+      "year": 2021,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2021M018",
+      "year": 2021,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2021M019",
+      "year": 2021,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2021M020",
+      "year": 2021,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2021M021",
+      "year": 2021,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2021M022",
+      "year": 2021,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2021M023",
+      "year": 2021,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2021M024",
+      "year": 2021,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2021M025",
+      "year": 2021,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2021M026",
+      "year": 2021,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2021L027",
+      "year": 2021,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2021L028",
+      "year": 2021,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2021L029",
+      "year": 2021,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2021L030",
+      "year": 2021,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2021L031",
+      "year": 2021,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2021L032",
+      "year": 2021,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2021L033",
+      "year": 2021,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2021L034",
+      "year": 2021,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2021L035",
+      "year": 2021,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2021L036",
+      "year": 2021,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2021L037",
+      "year": 2021,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2021L038",
+      "year": 2021,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2021L039",
+      "year": 2021,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2021L040",
+      "year": 2021,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2021L041",
+      "year": 2021,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2021L042",
+      "year": 2021,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2021L043",
+      "year": 2021,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2021L044",
+      "year": 2021,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2021L045",
+      "year": 2021,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2021L046",
+      "year": 2021,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2021L047",
+      "year": 2021,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2021L048",
+      "year": 2021,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2021L049",
+      "year": 2021,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2021L050",
+      "year": 2021,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2021L051",
+      "year": 2021,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2021L052",
+      "year": 2021,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2022M053",
+      "year": 2022,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2022M054",
+      "year": 2022,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2022M055",
+      "year": 2022,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2022M056",
+      "year": 2022,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2022M057",
+      "year": 2022,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2022M058",
+      "year": 2022,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2022M059",
+      "year": 2022,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2022M060",
+      "year": 2022,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2022M061",
+      "year": 2022,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2022M062",
+      "year": 2022,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2022M063",
+      "year": 2022,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2022M064",
+      "year": 2022,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2022M065",
+      "year": 2022,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2022M066",
+      "year": 2022,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2022M067",
+      "year": 2022,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2022M068",
+      "year": 2022,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2022M069",
+      "year": 2022,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2022M070",
+      "year": 2022,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2022M071",
+      "year": 2022,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2022M072",
+      "year": 2022,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2022M073",
+      "year": 2022,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2022M074",
+      "year": 2022,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2022M075",
+      "year": 2022,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2022M076",
+      "year": 2022,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2022M077",
+      "year": 2022,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2022M078",
+      "year": 2022,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2022L079",
+      "year": 2022,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2022L080",
+      "year": 2022,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2022L081",
+      "year": 2022,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2022L082",
+      "year": 2022,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2022L083",
+      "year": 2022,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2022L084",
+      "year": 2022,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2022L085",
+      "year": 2022,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2022L086",
+      "year": 2022,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2022L087",
+      "year": 2022,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2022L088",
+      "year": 2022,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2022L089",
+      "year": 2022,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2022L090",
+      "year": 2022,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2022L091",
+      "year": 2022,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2022L092",
+      "year": 2022,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2022L093",
+      "year": 2022,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2022L094",
+      "year": 2022,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2022L095",
+      "year": 2022,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2022L096",
+      "year": 2022,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2022L097",
+      "year": 2022,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2022L098",
+      "year": 2022,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2022L099",
+      "year": 2022,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2022L100",
+      "year": 2022,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2022L101",
+      "year": 2022,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2022L102",
+      "year": 2022,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2022L103",
+      "year": 2022,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2022L104",
+      "year": 2022,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2023M105",
+      "year": 2023,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2023M106",
+      "year": 2023,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2023M107",
+      "year": 2023,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2023M108",
+      "year": 2023,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2023M109",
+      "year": 2023,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2023M110",
+      "year": 2023,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2023M111",
+      "year": 2023,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2023M112",
+      "year": 2023,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2023M113",
+      "year": 2023,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2023M114",
+      "year": 2023,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2023M115",
+      "year": 2023,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2023M116",
+      "year": 2023,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2023M117",
+      "year": 2023,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2023M118",
+      "year": 2023,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2023M119",
+      "year": 2023,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2023M120",
+      "year": 2023,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2023M121",
+      "year": 2023,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2023M122",
+      "year": 2023,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2023M123",
+      "year": 2023,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2023M124",
+      "year": 2023,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2023M125",
+      "year": 2023,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2023M126",
+      "year": 2023,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2023M127",
+      "year": 2023,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2023M128",
+      "year": 2023,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2023M129",
+      "year": 2023,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2023M130",
+      "year": 2023,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2023L131",
+      "year": 2023,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2023L132",
+      "year": 2023,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2023L133",
+      "year": 2023,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2023L134",
+      "year": 2023,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2023L135",
+      "year": 2023,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2023L136",
+      "year": 2023,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2023L137",
+      "year": 2023,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2023L138",
+      "year": 2023,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2023L139",
+      "year": 2023,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2023L140",
+      "year": 2023,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2023L141",
+      "year": 2023,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2023L142",
+      "year": 2023,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2023L143",
+      "year": 2023,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2023L144",
+      "year": 2023,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2023L145",
+      "year": 2023,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2023L146",
+      "year": 2023,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2023L147",
+      "year": 2023,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2023L148",
+      "year": 2023,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2023L149",
+      "year": 2023,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2023L150",
+      "year": 2023,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2023L151",
+      "year": 2023,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2023L152",
+      "year": 2023,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2023L153",
+      "year": 2023,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2023L154",
+      "year": 2023,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2023L155",
+      "year": 2023,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2023L156",
+      "year": 2023,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2024M157",
+      "year": 2024,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2024M158",
+      "year": 2024,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2024M159",
+      "year": 2024,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2024M160",
+      "year": 2024,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2024M161",
+      "year": 2024,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2024M162",
+      "year": 2024,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2024M163",
+      "year": 2024,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2024M164",
+      "year": 2024,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2024M165",
+      "year": 2024,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2024M166",
+      "year": 2024,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2024M167",
+      "year": 2024,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2024M168",
+      "year": 2024,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2024M169",
+      "year": 2024,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2024M170",
+      "year": 2024,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2024M171",
+      "year": 2024,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2024M172",
+      "year": 2024,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2024M173",
+      "year": 2024,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2024M174",
+      "year": 2024,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2024M175",
+      "year": 2024,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2024M176",
+      "year": 2024,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2024M177",
+      "year": 2024,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2024M178",
+      "year": 2024,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2024M179",
+      "year": 2024,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2024M180",
+      "year": 2024,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2024M181",
+      "year": 2024,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2024M182",
+      "year": 2024,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2024L183",
+      "year": 2024,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2024L184",
+      "year": 2024,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2024L185",
+      "year": 2024,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2024L186",
+      "year": 2024,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2024L187",
+      "year": 2024,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2024L188",
+      "year": 2024,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2024L189",
+      "year": 2024,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2024L190",
+      "year": 2024,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2024L191",
+      "year": 2024,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2024L192",
+      "year": 2024,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2024L193",
+      "year": 2024,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2024L194",
+      "year": 2024,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2024L195",
+      "year": 2024,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2024L196",
+      "year": 2024,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2024L197",
+      "year": 2024,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2024L198",
+      "year": 2024,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2024L199",
+      "year": 2024,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2024L200",
+      "year": 2024,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2024L201",
+      "year": 2024,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2024L202",
+      "year": 2024,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2024L203",
+      "year": 2024,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2024L204",
+      "year": 2024,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2024L205",
+      "year": 2024,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2024L206",
+      "year": 2024,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2024L207",
+      "year": 2024,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2024L208",
+      "year": 2024,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2025M209",
+      "year": 2025,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2025M210",
+      "year": 2025,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2025M211",
+      "year": 2025,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2025M212",
+      "year": 2025,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2025M213",
+      "year": 2025,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2025M214",
+      "year": 2025,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2025M215",
+      "year": 2025,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2025M216",
+      "year": 2025,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2025M217",
+      "year": 2025,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2025M218",
+      "year": 2025,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2025M219",
+      "year": 2025,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2025M220",
+      "year": 2025,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2025M221",
+      "year": 2025,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2025M222",
+      "year": 2025,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2025M223",
+      "year": 2025,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2025M224",
+      "year": 2025,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2025M225",
+      "year": 2025,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2025M226",
+      "year": 2025,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2025M227",
+      "year": 2025,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2025M228",
+      "year": 2025,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2025M229",
+      "year": 2025,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2025M230",
+      "year": 2025,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2025M231",
+      "year": 2025,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2025M232",
+      "year": 2025,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2025M233",
+      "year": 2025,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2025M234",
+      "year": 2025,
+      "subject": "数学",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2025L235",
+      "year": 2025,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2025L236",
+      "year": 2025,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2025L237",
+      "year": 2025,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2025L238",
+      "year": 2025,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2025L239",
+      "year": 2025,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2025L240",
+      "year": 2025,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2025L241",
+      "year": 2025,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2025L242",
+      "year": 2025,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2025L243",
+      "year": 2025,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2025L244",
+      "year": 2025,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2025L245",
+      "year": 2025,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2025L246",
+      "year": 2025,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2025L247",
+      "year": 2025,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2025L248",
+      "year": 2025,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2025L249",
+      "year": 2025,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2025L250",
+      "year": 2025,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2025L251",
+      "year": 2025,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2025L252",
+      "year": 2025,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2025L253",
+      "year": 2025,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2025L254",
+      "year": 2025,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2025L255",
+      "year": 2025,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2025L256",
+      "year": 2025,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2025L257",
+      "year": 2025,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2025L258",
+      "year": 2025,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2025L259",
+      "year": 2025,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    },
+    {
+      "id": "MBA2025L260",
+      "year": 2025,
+      "subject": "逻辑",
+      "status": "available_in_feishu"
+    }
+  ]
+}

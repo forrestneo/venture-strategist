@@ -1,0 +1,73 @@
+{
+  "schema": "liurun-writing-assistant-qc-baseline/1",
+  "note": "质检失败基线。用于回归比对：新版本应不劣于基线。每次调整阈值或规则后，用真实文章重跑并更新此文件。",
+  "thresholds": {
+    "avg_sentence_len_max": 20,
+    "single_sentence_len_max": 40,
+    "short_sentence_ratio_min": 0.3,
+    "short_sentence_len": 10,
+    "paragraph_sentence_max": 3,
+    "question_rounds_min": 3,
+    "you_density_per_kilo_min": 8.0,
+    "benzhi_freq_max": 2,
+    "golden_count_min": 1,
+    "golden_count_max": 2,
+    "golden_candidate_len_max": 20
+  },
+  "threshold_status": {
+    "avg_sentence_len_max": "derived",
+    "single_sentence_len_max": "derived",
+    "short_sentence_ratio_min": "derived",
+    "short_sentence_len": "from_t3_checklist",
+    "paragraph_sentence_max": "from_t3_checklist",
+    "question_rounds_min": "derived",
+    "you_density_per_kilo_min": "unverified",
+    "benzhi_freq_max": "differentiated",
+    "golden_count_min": "from_t3_checklist",
+    "golden_count_max": "from_t3_checklist",
+    "golden_candidate_len_max": "from_t2_notes"
+  },
+  "check_inventory": {
+    "structure": ["S1", "S2", "S3", "S4"],
+    "style": ["E1", "E2", "E3", "E4", "E5"],
+    "content": ["C1", "C2", "C3"]
+  },
+  "known_failure_modes": [
+    {
+      "id": "F-AI-FLAVOR",
+      "symptom": "E4 命中套话或空洞形容词",
+      "fix": "按 references/ai-flavor-ban.md 第 5 节替换思路改写"
+    },
+    {
+      "id": "F-LONG-SENTENCE",
+      "symptom": "E5 平均句长或最长句超标",
+      "fix": "拆句，把复句拆成多个短句，见 references/language-metrics.md 第 2 节"
+    },
+    {
+      "id": "F-NO-SOURCE",
+      "symptom": "C2 出现数据但无来源标注",
+      "fix": "按 references/data-discipline.md 标注来源与时间，或删除该数据"
+    },
+    {
+      "id": "F-FLAT-HEADINGS",
+      "symptom": "S3 小标题过短或是分区标签",
+      "fix": "改写为完整观点，见 references/title-engineering.md 第 3 节"
+    },
+    {
+      "id": "F-PARALLEL-POINTS",
+      "symptom": "S4 句式混用，或 10点式未形成链式结构",
+      "fix": "统一句式；10点式把段尾改为下段开头的引子，见 references/structures.md 第 2 节"
+    },
+    {
+      "id": "F-PLURAL-ADDRESS",
+      "symptom": "E3 出现「大家」「各位」",
+      "fix": "改为「你」，见 references/eight-principles.md 心法二"
+    }
+  ],
+  "baseline_runs": [],
+  "notes": [
+    "you_density_per_kilo_min 为工程推导值，非作者本人明示，实测后应更新其 status",
+    "golden 原创性检查需配合 --golden-ref 参数与人工确认，脚本默认只统计候选数量",
+    "E5b 段落句数当前计为 WARN，因长段落有时是刻意为之（如 32 条的一句占一段）"
+  ]
+}

@@ -1,0 +1,23 @@
+name: equity-valuation
+version: "1.8.7"
+description: "专业股权估值引擎：DDM/DCF/相对估值/剩余收益，含WACC拆解与敏感性分析，输出网页版与Word版报告。"
+author: 依然飯特矽
+license: "All Rights Reserved"
+category: finance
+tags:
+  - 股权估值
+  - 估值建模
+  - DCF
+  - DDM
+  - WACC
+  - 相对估值
+  - 敏感性分析
+  - 投资银行
+  - 尽职调查
+platforms:
+  - WorkBuddy
+  - QClaw
+  - ima
+  - Claude Code
+  - Cursor
+notes: "市场安装使用授权；禁止复制、反编译或未经授权的派生分发。"

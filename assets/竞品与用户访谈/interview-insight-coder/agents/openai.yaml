@@ -1,0 +1,6 @@
+interface:
+  display_name: "用户访谈洞察编码器"
+  short_description: "编码用户访谈语料并输出主题洞察机会和原话证据"
+  default_prompt: "Use $interview-insight-coder to process this material and produce a practical report."
+policy:
+  allow_implicit_invocation: true

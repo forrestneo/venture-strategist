@@ -1,0 +1,6 @@
+id,status,claim,source,source_version,date,source_authority,scope_or_caliber,supersedes,evidence_strength,field_status,conflict_or_limit,used_for,conclusion_stability,overturn_condition,model_version,next_validation
+E-001,fact,,,,,E0,,,,
+V-001,interviewee_view,,,,,E0,,,,
+A-001,analysis_judgment,,,,,E0,,,,
+H-001,hypothesis,,,,,E0,,,,
+P-001,pending_verification,,,,,E0,,,,

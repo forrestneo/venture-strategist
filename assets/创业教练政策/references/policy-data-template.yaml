@@ -1,0 +1,64 @@
+# 政策数据模板（v1.2）
+# 复制此文件为 data/policy-YYYY-MM.yaml，然后填入实际数据
+# 字段说明见 references/policy-data-schema.md
+# 校验命令：python scripts/update_policy_data.py validate <file>
+
+- policy_id: sh-2026-XX-xxxxxx      # 必填，格式：小写字母/数字/连字符，3-64 字符
+  title: 政策完整名称               # 必填
+  city: sh                          # 必填：sh/bj/sz/hz/suzhou/hf/wh/cd/other
+  level: 市级                       # 必填：国家级/省级/市级/区级
+  department: 发文单位              # 必填
+  publish_date: 2026-XX-XX          # 必填，YYYY-MM-DD
+  deadline: 2026-XX-XX              # 必填，YYYY-MM-DD 或 rolling
+  target:                           # 必填，适用对象（数组）
+    - 应届生
+    - 上海户籍
+  amount: 8000 元                   # 必填，具体金额 或 "以官方公告为准"
+  amount_type: 一次性                # 必填：一次性/按月/按年/免息贷款/贴息
+  url: https://xxx.sh.gov.cn/xxx    # 必填，官方公告 URL
+  tags:                             # 选填
+    - 创业
+    - 补贴
+  summary: 一句话摘要                # 选填
+  status: open                       # 选填：open/closing-soon/closed
+
+# 示例 2：常年受理的政策
+- policy_id: sh-rolling-cyrhdk
+  title: 上海市创业担保贷款
+  city: sh
+  level: 市级
+  department: 上海市人社局
+  publish_date: 2026-01-01
+  deadline: rolling                  # 常年受理
+  target:
+    - 18-45 岁
+    - 上海注册
+  amount: 30-50 万
+  amount_type: 免息贷款
+  url: https://rsj.sh.gov.cn/xxx
+  tags:
+    - 融资
+    - 担保
+  summary: 18-45 岁创业可申请 30-50 万贴息贷款
+  status: open
+
+# 示例 3：多对象适用
+- policy_id: bj-2026-cyczl
+  title: 北京市创业资金奖励
+  city: bj
+  level: 市级
+  department: 北京市人社局
+  publish_date: 2026-08-15
+  deadline: 2026-12-31
+  target:
+    - 高校毕业生
+    - 毕业 2 年内
+    - 35 岁以下
+  amount: 最高 10 万
+  amount_type: 一次性
+  url: https://rsj.beijing.gov.cn/xxx
+  tags:
+    - 创业
+    - 资金
+  summary: 高校毕业生首次创业最高奖 10 万
+  status: open

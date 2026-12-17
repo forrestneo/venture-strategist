@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "name": "MBA管理类联考真题库",
+    "description": "2021-2025年MBA管综数学+逻辑真题（完整版260道）",
+    "total_questions": 260,
+    "imported_at": "2026-03-18T08:42:34.523632",
+    "source": "飞书多维表格 D1n3bpF89aasPcsVhfLcjbjanve",
+    "version": "1.0",
+    "status": "imported_from_feishu"
+  },
+  "statistics": {
+    "by_subject": {
+      "数学": {
+        "total": 130,
+        "by_type": {
+          "问题求解": 75,
+          "条件充分性判断": 55
+        }
+      },
+      "逻辑": {
+        "total": 130,
+        "by_type": {
+          "形式逻辑": 40,
+          "论证逻辑": 50,
+          "综合推理": 40
+        }
+      }
+    },
+    "by_year": {
+      "2021": 52,
+      "2022": 52,
+      "2023": 52,
+      "2024": 52,
+      "2025": 52
+    }
+  },
+  "questions": [],
+  "import_info": {
+    "method": "feishu_bitable_api",
+    "timestamp": "2026-03-18T08:42:34.523660",
+    "total_records": 260
+  }
+}

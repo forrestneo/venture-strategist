@@ -1,0 +1,9 @@
+{
+  "slug": "zh-costcontrol",
+  "displayName": "成本控制",
+  "price_cny_per_call": 9.9,
+  "tier": "按次",
+  "category": "professional",
+  "license": "MIT",
+  "upstream": null
+}

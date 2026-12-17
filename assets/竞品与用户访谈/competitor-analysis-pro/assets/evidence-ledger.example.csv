@@ -1,0 +1,13 @@
+id,dim,claim,value,unit,source_type,source_url,publish_date,grade
+E01,价格,某品牌白桃500ml天猫到手价,5.5,元,商品页,https://example.com/demo1,抓:2026-11-18,E2
+E02,价格,某品牌青柠480ml京东到手价,4.8,元,商品页,https://example.com/demo2,抓:2026-11-18,E2
+E03,价格,新锐品牌330ml抖音日常价,3.9,元,商品页,https://example.com/demo3,抓:2026-11-18,E2
+E04,价格,品类线上均价,4.6,元,行业报告,https://example.com/r1,2026-09-01,E3
+E05,价格,头部品牌750ml天猫到手价,6.9,元,商品页,https://example.com/demo5,抓:2026-11-18,E2
+E06,渠道,品牌A天猫店月销,42000,件,商品页,https://example.com/demo6,抓:2026-11-18,E2
+E07,渠道,品牌A线上渠道占比,45,%,行业报告,https://example.com/r1,2026-09-01,E3
+E08,渠道,品牌B抖音渠道占比,65,%,行业报告,https://example.com/r1,2026-09-01,E3
+E09,营销,品类词下关联达人量级,1200,位,公开榜单,https://example.com/rank,2026-11-10,E3
+E10,营销,品牌B月投放素材量级,800,条,公开榜单,https://example.com/rank,2026-11-10,E3
+E11,用户,差评高频词前三位,包装漏液,词,商品评价,https://example.com/demo11,抓:2026-11-18,E2
+E12,用户,差评中提及价格的条目占比,18,%,商品评价,https://example.com/demo12,抓:2026-11-18,E2

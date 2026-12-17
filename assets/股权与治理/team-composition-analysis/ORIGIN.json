@@ -1,0 +1,19 @@
+{
+  "source_key": "wshobson__agents",
+  "repo_url": "https://github.com/wshobson/agents",
+  "commit": "c4b82b0ad771190355eb8e204b1329732a18449a",
+  "source_relative_path": "plugins/startup-business-analyst/skills/team-composition-analysis/SKILL.md",
+  "source_skill_sha256": "d97efdb6f2673a30c64c9ca22ac31eed3aba8637ec7c8f3d45ef5a96f38e396b",
+  "source_tree_sha256": "43c420a037f9e462434b0cea3ed7ca93b2ee1c30438ddbeb32158444710d262f",
+  "effective_license": "MIT",
+  "license_files": [
+    "LICENSE"
+  ],
+  "target_category": "business-operations",
+  "selected_rank": 730,
+  "public_branding_applied": true,
+  "product_display_name": "初创团队架构与股权设计｜简诗 AI",
+  "product_slug": "team-composition-analysis",
+  "productization": "简诗 AI canonical v1",
+  "product_summary": "为种子轮到A轮阶段的创业公司设计团队结构、招聘计划、薪酬策略和股权分配方案，按收入里程碑对齐各角色入职时间。"
+}

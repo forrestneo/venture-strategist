@@ -1,0 +1,64 @@
+{
+  "version": "1.0.0",
+  "framework": "六维竞争战略分析",
+  "outputFormat": "docx",
+  "dimensions": {
+    "competitiveLandscape": {
+      "name": "竞争格局分析",
+      "key": "competitive-landscape",
+      "color": "#E63946",
+      "sections": ["参与者", "市场份额", "五力分析", "态势矩阵"]
+    },
+    "moat": {
+      "name": "护城河分析",
+      "key": "moat",
+      "color": "#457B9D",
+      "sections": ["类型识别", "宽度评估", "动态变化"]
+    },
+    "differentiation": {
+      "name": "差异化战略分析",
+      "key": "differentiation",
+      "color": "#2A9D8F",
+      "sections": ["维度识别", "价值评估", "可持续性"]
+    },
+    "costStrategy": {
+      "name": "成本战略分析",
+      "key": "cost-strategy",
+      "color": "#E9C46A",
+      "sections": ["成本结构", "优势来源", "战略类型"]
+    },
+    "concentration": {
+      "name": "集中度分析",
+      "key": "concentration",
+      "color": "#F4A261",
+      "sections": ["集中度测量", "市场结构", "影响分析"]
+    },
+    "offenseDefense": {
+      "name": "攻守策略分析",
+      "key": "offense-defense",
+      "color": "#264653",
+      "sections": ["进攻策略", "防御策略", "行动方案"]
+    }
+  },
+  "porterFiveForces": {
+    "existingCompetitors": "现有竞争者",
+    "supplierPower": "供应商议价能力",
+    "buyerPower": "买方议价能力",
+    "newEntrants": "潜在进入者",
+    "substitutes": "替代品威胁"
+  },
+  "moatTypes": {
+    "intangibleAssets": "无形资产",
+    "switchingCosts": "转换成本",
+    "networkEffects": "网络效应",
+    "costAdvantage": "成本优势",
+    "resourceAdvantage": "资源优势"
+  },
+  "reportStructure": {
+    "cover": true,
+    "executiveSummary": true,
+    "sixDimensions": true,
+    "conclusion": true,
+    "appendix": true
+  }
+}

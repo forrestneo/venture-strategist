@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 952 728" width="952" height="728" style="font-family: var(--font-sans, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif); max-width:100%; height:auto;" role="img">
+  <title>在线健身餐订阅服务 精益画布（虚构示例）</title>
+  <desc>基于精益创业实战方法论的 9 栏精益画布，使用柔和配色区分各模块。本案例为演示用途的虚构创业场景。</desc>
+
+  <!-- 白色背景（避免透明） -->
+  <rect x="0" y="0" width="952" height="728" fill="#ffffff"/>
+
+  <g transform="scale(1.4)">
+    <rect x="40" y="20" width="600" height="48" rx="12" fill="#eaf3de" stroke="#639922" stroke-width="0.5"/>
+    <text x="340" y="37" text-anchor="middle" font-size="14" font-weight="500" fill="#173404">精益画布 ·「在线健身餐订阅服务」示例（虚构）</text>
+    <text x="340" y="55" text-anchor="middle" font-size="11" fill="#3b6d11">基于《精益创业实战》(Running Lean) 方法论 · 仅作演示</text>
+
+    <rect x="40" y="78" width="112" height="172" rx="10" fill="#e6f1fb" stroke="#378add" stroke-width="0.8"/>
+    <text x="60" y="100" font-size="13" font-weight="500" fill="#042c53">问题</text>
+    <foreignObject x="46" y="110" width="100" height="130">
+      <div xmlns="http://www.w3.org/1999/xhtml" style="font-size:11px;line-height:1.55;color:#0c447c;padding-right:4px;">
+        上班族想健康饮食但没时间备餐；外卖高油盐<br/>
+        健身餐贵、口味单一、难坚持<br/>
+        <span style="color:#185fa5;font-weight:500;">现有替代：</span>外卖、便利店轻食、自己做饭、教练建议
+      </div>
+    </foreignObject>
+
+    <rect x="160" y="78" width="112" height="172" rx="10" fill="#faeeda" stroke="#ef9f27" stroke-width="0.8"/>
+    <text x="180" y="100" font-size="13" font-weight="500" fill="#412402">关键指标</text>
+    <foreignObject x="166" y="110" width="100" height="130">
+      <div xmlns="http://www.w3.org/1999/xhtml" style="font-size:11px;line-height:1.55;color:#633806;padding-right:4px;">
+        首单转化率<br/>
+        周复购率 / 留存率<br/>
+        客单价<br/>
+        每单履约成本
+      </div>
+    </foreignObject>
+
+    <rect x="280" y="78" width="112" height="172" rx="10" fill="#eaf3de" stroke="#639922" stroke-width="0.8"/>
+    <text x="300" y="100" font-size="13" font-weight="500" fill="#173404">独特价值主张</text>
+    <foreignObject x="286" y="115" width="100" height="125">
+      <div xmlns="http://www.w3.org/1999/xhtml" style="font-size:11px;line-height:1.55;color:#27500a;padding-right:4px;">
+        <span style="font-weight:500;">"按你的目标每周配送、好吃能坚持的健身餐"</span><br/><br/>
+        个性化定制 × 稳定口感 × 省时
+      </div>
+    </foreignObject>
+
+    <rect x="400" y="78" width="112" height="172" rx="10" fill="#faece7" stroke="#f0997b" stroke-width="0.8"/>
+    <text x="420" y="100" font-size="13" font-weight="500" fill="#4a1b0c">门槛优势</text>
+    <foreignObject x="406" y="110" width="100" height="130">
+      <div xmlns="http://www.w3.org/1999/xhtml" style="font-size:11px;line-height:1.55;color:#712b13;padding-right:4px;">
+        口味评分与复购预测模型（数据越用越准）；与本地中央厨房的长期排他产能协议。
+      </div>
+    </foreignObject>
+
+    <rect x="520" y="78" width="120" height="172" rx="10" fill="#eeedfe" stroke="#7f77dd" stroke-width="0.8"/>
+    <text x="540" y="100" font-size="13" font-weight="500" fill="#26215c">客户群体</text>
+    <foreignObject x="526" y="110" width="108" height="130">
+      <div xmlns="http://www.w3.org/1999/xhtml" style="font-size:11px;line-height:1.55;color:#3c3489;padding-right:4px;">
+        一二线城市上班族健身人群<br/>
+        关注体重管理的白领<br/>
+        私教工作室导流客户
+      </div>
+    </foreignObject>
+
+    <rect x="40" y="262" width="148" height="154" rx="10" fill="#e1f5ee" stroke="#5dcaa5" stroke-width="0.8"/>
+    <text x="60" y="284" font-size="13" font-weight="500" fill="#04342c">解决方案</text>
+    <foreignObject x="46" y="294" width="136" height="116">
+      <div xmlns="http://www.w3.org/1999/xhtml" style="font-size:11px;line-height:1.55;color:#085041;padding-right:4px;">
+        问卷生成个性化周餐单<br/>
+        中央厨房标准化备餐 + 冷链配送<br/>
+        App 打卡 + 营养师轻咨询
+      </div>
+    </foreignObject>
+
+    <rect x="196" y="262" width="148" height="154" rx="10" fill="#fbeaf0" stroke="#ed93b1" stroke-width="0.8"/>
+    <text x="216" y="284" font-size="13" font-weight="500" fill="#4b1528">渠道</text>
+    <foreignObject x="202" y="294" width="136" height="116">
+      <div xmlns="http://www.w3.org/1999/xhtml" style="font-size:11px;line-height:1.55;color:#72243e;padding-right:4px;">
+        应用商店 / 小程序投放<br/>
+        健身博主与私教合作引流<br/>
+        老客转介绍裂变
+      </div>
+    </foreignObject>
+
+    <rect x="352" y="262" width="148" height="154" rx="10" fill="#f1efe8" stroke="#888780" stroke-width="0.8"/>
+    <text x="372" y="284" font-size="13" font-weight="500" fill="#2c2c2a">成本结构</text>
+    <foreignObject x="358" y="294" width="136" height="116">
+      <div xmlns="http://www.w3.org/1999/xhtml" style="font-size:11px;line-height:1.55;color:#444441;padding-right:4px;">
+        食材与中央厨房加工费<br/>
+        冷链物流<br/>
+        获客投放<br/>
+        技术与人力
+      </div>
+    </foreignObject>
+
+    <rect x="508" y="262" width="132" height="154" rx="10" fill="#faeeda" stroke="#ef9f27" stroke-width="0.8"/>
+    <text x="528" y="284" font-size="13" font-weight="500" fill="#412402">收入来源</text>
+    <foreignObject x="514" y="294" width="120" height="116">
+      <div xmlns="http://www.w3.org/1999/xhtml" style="font-size:11px;line-height:1.55;color:#633806;padding-right:4px;">
+        周 / 月订阅餐费<br/>
+        单点加购<br/>
+        企业团餐<br/>
+        营养师增值咨询
+      </div>
+    </foreignObject>
+
+    <text x="340" y="450" text-anchor="middle" font-size="10" fill="#5f5e5a">颜色编码：蓝色=问题 · 琥珀色=指标/收入 · 绿色=UVP · 珊瑚色=优势 · 紫色=客户 · 青色=方案 · 粉色=渠道 · 灰色=成本</text>
+  </g>
+</svg>

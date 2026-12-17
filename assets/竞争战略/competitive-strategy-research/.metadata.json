@@ -1,0 +1,20 @@
+{
+  "assetType": "skill",
+  "name": "competitive-strategy-research",
+  "displayName": "竞争战略研究报告生成器",
+  "semver": "1.0.0",
+  "description": "专业的竞争战略分析工具，通过六维分析框架（竞争格局、护城河、差异化战略、成本战略、集中度分析、攻守策略）生成完整的竞争战略研究报告。适用于企业战略规划、竞争情报分析、投资决策等场景。",
+  "author": "your-name",
+  "tags": [
+    "competitive-strategy",
+    "market-analysis",
+    "moat",
+    "differentiation",
+    "cost-leadership",
+    "market-concentration",
+    "business-strategy",
+    "docx"
+  ],
+  "category": "strategy",
+  "entry": "SKILL.md"
+}

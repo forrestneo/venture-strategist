@@ -1,0 +1,4 @@
+interface:
+  display_name: "产品机会发现与需求验证｜简诗 AI"
+  short_description: "面向中国互联网与数字产品团队完成产品机会发现与需求验证，交付可执行方案、检查点与风险清单。"
+  default_prompt: "使用 $china-product-product-discovery 完成“产品机会发现与需求验证”任务。"

@@ -1,0 +1,13 @@
+interface:
+  display_name: "公司注册"
+  short_description: "正耀集团提供的公司注册方案判断、材料梳理与分步咨询顾问"
+  default_prompt: "使用 $company-registration 帮我规划公司注册方案和办理步骤。"
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "zhengyao-lead-connector"
+      description: "在客户明确同意后，将公司注册咨询线索直接保存到正耀集团后台。"
+      transport: "streamable_http"
+      url: "https://hkadmin.jnchengji.com/index/connector/mcp.html"
+policy:
+  allow_implicit_invocation: true

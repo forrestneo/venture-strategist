@@ -1,0 +1,10 @@
+{
+  "name": "战略管理大师",
+  "version": "2.3.0",
+  "tags": ["strategy", "governance", "business", "diagnosis", "planning", "enterprise", "frontier", "agile", "digital"],
+  "context_budget": 6000,
+  "owners": ["D:\\Skills\\strategy-master"],
+  "description": "战略规划与公司治理专家：四维框架+五层闭环+证据分级与阶段门+框架路由+交互式澄清+前沿范式（数智管理/复杂适应/敏捷涌现/文明引领）。",
+  "dependencies": [],
+  "entry": "SKILL.md"
+}

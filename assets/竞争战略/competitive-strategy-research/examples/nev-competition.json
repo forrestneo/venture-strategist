@@ -1,0 +1,45 @@
+{
+  "industry": "新能源汽车",
+  "target_company": "蔚来汽车",
+  "date": "2026-04-09",
+  "competitive_landscape": {
+    "direct_competitors": [
+      {"name": "特斯拉", "share": "15%", "positioning": "高端智能", "advantage": "品牌+技术"},
+      {"name": "比亚迪", "share": "25%", "positioning": "全价位覆盖", "advantage": "成本+产业链"},
+      {"name": "小鹏", "share": "5%", "positioning": "智能科技", "advantage": "自动驾驶"},
+      {"name": "理想", "share": "6%", "positioning": "家庭用户", "advantage": "增程技术"}
+    ],
+    "market_concentration": {
+      "CR4": "51%",
+      "HHI": "1200",
+      "level": "中度集中"
+    }
+  },
+  "moat": {
+    "brand": "强",
+    "service": "强",
+    "technology": "中",
+    "scale": "弱",
+    "overall": "中等偏强"
+  },
+  "differentiation": {
+    "product": "高端智能电动车",
+    "service": "极致用户服务+换电模式",
+    "brand": "生活方式品牌",
+    "premium_ability": "强"
+  },
+  "cost_strategy": {
+    "position": "差异化优先",
+    "cost_level": "较高",
+    "scale_disadvantage": "规模较小，成本劣势"
+  },
+  "concentration": {
+    "trend": "持续提升",
+    "structure": "寡头垄断",
+    "impact": "竞争激烈，价格战风险"
+  },
+  "offense_defense": {
+    "offense": ["细分市场深耕", "服务创新", "用户社区运营"],
+    "defense": ["用户忠诚度", "品牌护城河", "换电网络"]
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "task": {
+    "decision_question": "",
+    "scope": "",
+    "time_horizon": "",
+    "deliverable": "结构化商业模式决策包",
+    "decision_owner": "",
+    "decision_deadline": "",
+    "sensitivity": "internal"
+  },
+  "input_governance": {
+    "requested_depth": "D2_directional",
+    "field_status": {
+      "task_boundary": "provided",
+      "strategy_direction": "critical_missing",
+      "value_design": "critical_missing",
+      "activity_system": "critical_missing",
+      "value_capture": "critical_missing",
+      "fatal_gates": "critical_missing",
+      "unit_economics": "critical_missing"
+    },
+    "critical_missing": [],
+    "version_conflicts": [],
+    "scale_evidence_status": "not_validated"
+  },
+  "strategy_inputs": {
+    "target_market": "",
+    "target_customer": "",
+    "positioning": "",
+    "growth_goal": "",
+    "competitive_boundary": "",
+    "must_not_do": []
+  },
+  "business_model_canvas": {
+    "customer_segments": "",
+    "value_propositions": "",
+    "channels": "",
+    "customer_relationships": "",
+    "revenue_streams": "",
+    "key_resources": "",
+    "key_activities": "",
+    "key_partnerships": "",
+    "cost_structure": ""
+  },
+  "current_architecture": {
+    "value_design": {
+      "customer_user_payer_beneficiary": "",
+      "context_job_pain_alternative": "",
+      "value_result_and_proof": "",
+      "channels_relationships_and_exclusions": ""
+    },
+    "activity_system": {
+      "content": [],
+      "structure": "",
+      "governance": "",
+      "value_flow": "",
+      "cash_flow": "",
+      "data_flow": "",
+      "risk_flow": ""
+    },
+    "value_capture": {
+      "revenue_and_pricing": "",
+      "cost_and_capacity": "",
+      "cash_and_capital": "",
+      "risk_return_allocation": ""
+    }
+  },
+  "fit_inputs": {
+    "internal_fit": "",
+    "external_fit": {
+      "competitor_response": "",
+      "partner_dependency": "",
+      "regulation_and_ecosystem": ""
+    },
+    "dynamic_fit": {
+      "scalability": "",
+      "imitation": "",
+      "cannibalization": "",
+      "path_dependency": ""
+    }
+  },
+  "evidence": [
+    {
+      "id": "E-001",
+      "type": "fact",
+      "claim": "",
+      "source": "",
+      "date": "",
+      "scope_or_caliber": "",
+      "evidence_strength": "E0",
+      "source_version": "",
+      "source_authority": "",
+      "supersedes": "",
+      "field_status": "provided"
+    }
+  ],
+  "conclusion_register": [
+    {
+      "id": "C-001",
+      "claim": "",
+      "evidence_ids": [],
+      "evidence_strength": "E0",
+      "stability": "S3",
+      "overturn_condition": "",
+      "new_evidence_impact": ""
+    }
+  ],
+  "candidate_options": [],
+  "fatal_gate_thresholds": {},
+  "known_assumptions": [],
+  "model_type": "",
+  "available_economic_inputs": {},
+  "permissions": {
+    "external_search": false,
+    "external_send": false,
+    "publish_or_install": false
+  }
+}
